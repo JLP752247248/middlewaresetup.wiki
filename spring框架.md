@@ -1,4 +1,5 @@
 ## 启动流程
+https://zhuanlan.zhihu.com/p/344319052
 ### 几个关键接口和类
 BeanFactory
 ApplicationContext
@@ -10,7 +11,6 @@ initBeanFactoryPostProcessor
 invokeBeanFactoryPostProcessor
 registerBeanPostProcessors
 initMessageSource
-register.regist
 multicast.addListenters
 
 ## bean生命周期
