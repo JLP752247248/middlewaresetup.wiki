@@ -3,6 +3,9 @@ https://zhuanlan.zhihu.com/p/344319052
 ### 几个关键接口和类
 BeanFactory
 ApplicationContext
+DefaultListableBeanFactory
+AbstractApplicationContext
+
 spring启动入口是applicationContext.refresh()
 ### refresh里面的动作
 obtainRefreshBeanFactory
